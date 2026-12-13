@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maintainer-desk"
+version = "0.1.0"
+description = "Triage issues, review pull requests, draft release notes, and check repository health from the public GitHub API"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Sindi Alda" }]
+keywords = ["github", "maintainer", "triage", "release-notes", "open-source"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Bug Tracking",
+]
+dependencies = []
+
+[project.scripts]
+maintainer-desk = "maintainer_desk.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
